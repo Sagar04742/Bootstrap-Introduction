@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brewline Cafe</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --brown:#6b4226;
+    --brown-dark:#4a2c18;
+    --cream:#f5f0e8;
+  }
+  body{
+    font-family:'Poppins', sans-serif;
+    color:#2b2b2b;
+    background:var(--cream);
+  }
+  .navbar{
+    background:var(--brown-dark);
+    padding:18px 0;
+  }
+  .navbar-brand{
+    font-weight:700;
+    color:#f5f0e8!important;
+    letter-spacing:1px;
+  }
+  .nav-link{ color:#e8ddd0!important; margin:0 10px; }
+  .nav-link:hover{ color:#fff!important; }
+
+  .hero{
+    background:
+      linear-gradient(rgba(74,44,24,.75), rgba(74,44,24,.75)),
+      url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    color:#fff;
+    padding:150px 0;
+    text-align:center;
+  }
+  .hero h1{ font-weight:700; font-size:3rem; margin-bottom:20px; }
+  .hero p{ font-size:1.1rem; color:#e8ddd0; max-width:550px; margin:0 auto 30px; }
+  .btn-brown{
+    background:var(--brown);
+    border:none;
+    color:#fff;
+    padding:12px 30px;
+    font-weight:700;
+    border-radius:4px;
+  }
+  .btn-brown:hover{ background:var(--brown-dark); color:#fff; }
+
+  .section-title{
+    font-weight:700;
+    text-align:center;
+    margin-bottom:40px;
+    color:var(--brown-dark);
+  }
+
+  .menu-card{
+    border:1px solid #e2d8c8;
+    border-radius:6px;
+    overflow:hidden;
+    background:#fff;
+    height:100%;
+  }
+  .menu-card img{ height:200px; width:100%; object-fit:cover; }
+  .price-tag{
+    background:var(--brown);
+    color:#fff;
+    padding:4px 12px;
+    border-radius:4px;
+    font-size:.85rem;
+  }
+
+  .about-img{ border-radius:6px; }
+
+  footer{
+    background:var(--brown-dark);
+    color:#e8ddd0;
+    padding:25px 0;
+    text-align:center;
+    font-size:.85rem;
+  }
+  footer a{ color:#fff; }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Brewline Cafe</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" style="border-color:#fff;">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container">
+    <h1>Crafted Coffee. Honest Flavors.</h1>
+    <p>A cozy corner where every cup tells a story — locally sourced beans, slow-brewed with care.</p>
+    <a href="#menu" class="btn btn-light">View Menu</a>
+  </div>
+</section>
+
+<!-- Menu -->
+<section class="py-5" id="menu">
+  <div class="container">
+    <h2 class="section-title">Our Specialties</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Espresso">
+          <div class="p-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Classic Espresso</h5>
+              <span class="price-tag">₹120</span>
+            </div>
+            <p class="small text-muted mb-0">Rich, bold, brewed from single-origin beans.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80" alt="Cappuccino">
+          <div class="p-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Creamy Cappuccino</h5>
+              <span class="price-tag">₹150</span>
+            </div>
+            <p class="small text-muted mb-0">Smooth milk foam over a strong espresso shot.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Pastry">
+          <div class="p-3">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h5 class="mb-0">Fresh Pastries</h5>
+              <span class="price-tag">₹90</span>
+            </div>
+            <p class="small text-muted mb-0">Baked daily — croissants, muffins, and more.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="py-5 bg-white" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=700&q=80" class="img-fluid about-img" alt="Cafe interior">
+      </div>
+      <div class="col-md-6">
+        <h2 class="mb-3" style="color:var(--brown-dark); font-weight:700;">Our Story</h2>
+        <p class="text-muted">Brewline started as a small corner shop with one mission — serve coffee that feels like home. Today, we're proud to be a neighborhood favorite for students and coffee lovers alike.</p>
+        <p class="text-muted">Every cup is crafted with care, using locally sourced beans.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="py-5" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Your name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="you@example.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-brown w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p class="mb-1">&copy; 2026 Brewline Cafe. All rights reserved.</p>
+    <p class="mb-0">Built with Bootstrap 5 by <a href="#">Sagar Gupta</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
